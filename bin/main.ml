@@ -23,4 +23,5 @@ let () =
   close_in ic;
   match d with
   | "1" -> part p content (module Day1 : Day)
+  | "2" -> part p content (module Day2 : Day)
   | _ -> failwith "day not done (yet)"
