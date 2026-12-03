@@ -10,7 +10,8 @@ let part p content (module P : Day) =
     | "1" -> P.part_one content
     | "2" -> P.part_two content
     | _ -> failwith "invalid part")
-  |> print_int
+  |> print_int;
+  print_newline ()
 
 let () =
   let d, p =
@@ -24,4 +25,5 @@ let () =
   match d with
   | "1" -> part p content (module Day1 : Day)
   | "2" -> part p content (module Day2 : Day)
+  | "3" -> part p content (module Day3 : Day)
   | _ -> failwith "day not done (yet)"
