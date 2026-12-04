@@ -26,4 +26,5 @@ let () =
   | "1" -> part p content (module Day1 : Day)
   | "2" -> part p content (module Day2 : Day)
   | "3" -> part p content (module Day3 : Day)
+  | "4" -> part p content (module Day4 : Day)
   | _ -> failwith "day not done (yet)"
